@@ -1,0 +1,188 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Lato:wght@300;400&family=Nunito+Sans:opsz,wght@6..12,300;6..12,400;6..12,500;6..12,600&family=Open+Sans:wght@300;400&family=Roboto:wght@300&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Add a soft gradient background to the body */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  color: #22223b;
+  transition: background 0.4s;
+}
+
+/* Improve heading styles */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Nunito Sans', 'Inter', 'Roboto', sans-serif;
+  font-weight: 600;
+  color: #3f355c;
+  margin-bottom: 0.5em;
+  letter-spacing: 0.5px;
+}
+
+/* Card style for containers */
+.card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px #00000014;
+  padding: 2rem;
+  margin: 1rem 0;
+  transition: box-shadow 0.3s;
+}
+
+.card:hover {
+  box-shadow: 0 8px 32px #00000022;
+}
+
+/* Smoother button styles */
+button {
+  background: linear-gradient(90deg, #9797e7 0%, #bae716 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7em 1.5em;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #00000011;
+  transition: background 0.3s, box-shadow 0.3s, opacity 0.2s;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #1414df 0%, #bae716 100%);
+  opacity: 0.85;
+  box-shadow: 0 4px 16px #00000022;
+}
+
+/* Input fields */
+input,
+textarea,
+select {
+  border: 1px solid #9797e7;
+  border-radius: 8px;
+  padding: 0.6em 1em;
+  font-size: 1rem;
+  margin-bottom: 1em;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #bae716;
+  box-shadow: 0 0 0 2px #bae71644;
+}
+
+/* Subtle link styles */
+a {
+  color: #3f355c;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: #1414df;
+  text-decoration: underline;
+}
+
+input:disabled,
+button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+button:hover {
+  opacity: 0.7;
+}
+
+.shadow-custom {
+  box-shadow: 0px 8px 24px #00000011;
+}
+
+::-webkit-scrollbar {
+  background: #9797e70c;
+  width: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #bae716c4;
+  transition: cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #bae716;
+}
+
+html.light ::-webkit-scrollbar-thumb {
+  background: #0000ff85;
+}
+
+html.light ::-webkit-scrollbar-thumb:hover {
+  background: #0000ff;
+}
+
+/* custom slider button */
+.slick-slider .slick-arrow {
+  height: 50px;
+  width: 50px;
+  background-color: #3f355c;
+  z-index: 5;
+  border-radius: 100px;
+}
+
+.slick-slider .slick-arrow:hover {
+  background-color: #1414df;
+}
+
+.slick-slider .slick-arrow::before {
+  color: #ffffff;
+  font-size: 52px;
+  font-weight: 700;
+  box-shadow: 0px 3px 5px #0000003d;
+  border-radius: 100px;
+}
+
+.slick-slider .slick-next {
+  right: -12px;
+}
+
+.slick-slider .slick-prev {
+  left: -12px;
+}
+
+.slick-dots {
+  bottom: 7px;
+}
+
+.slick-dots li {
+  background-color: rgba(255, 255, 255, 0.356);
+  border-radius: 50%;
+  height: 15px;
+  width: 15px;
+  transition: all cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+.slick-dots button::before {
+  content: "";
+  display: none;
+}
+
+.slick-dots .slick-active {
+  background: #ffffff;
+  height: 22px;
+  width: 22px;
+}
